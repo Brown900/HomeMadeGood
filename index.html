@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Baked Goods by Cheryl Brown | Houston Catering, Meal Prep & Bakery</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=DM+Serif+Display&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#FAF7F2;--oat:#EFE8DD;--esp:#2E241E;--amber:#C87D32;--coral:#E07A5F;--muted:#6B5B4E}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;background:var(--cream);color:var(--esp);line-height:1.55}
+h1,h2,h3,.logo{font-family:'DM Serif Display',serif;font-weight:400;line-height:1.1}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1166px;margin:0 auto;padding:0 24px}
+.eyebrow{font-size:.8rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--amber);margin-bottom:12px}
+h2{font-size:clamp(2rem,4vw,2.75rem)}
+.rule{width:60px;height:3px;background:var(--amber);border:0;margin:20px 0}
+.btn{display:inline-block;font:700 1rem 'DM Sans',sans-serif;padding:17px 30px;border-radius:999px;cursor:pointer;border:2px solid transparent;transition:background .2s,color .2s}
+.btn-coral{background:var(--coral);color:#fff}.btn-coral:hover{background:#c96548}
+.btn-out{border-color:var(--amber);color:var(--amber)}.btn-out:hover{background:var(--amber);color:#fff}
+/* header + hero */
+.hero{display:grid;grid-template-columns:1fr 1fr;min-height:740px}
+.hero-text{padding:48px 48px 64px max(24px,calc((100vw - 1166px)/2 + 24px));display:flex;flex-direction:column}
+nav{display:flex;align-items:center;gap:36px;margin-bottom:96px;flex-wrap:wrap}
+.logo{font-size:1.4rem}
+nav .links{display:flex;gap:22px;font-size:.95rem;font-weight:500;color:var(--muted)}
+nav .links a:hover{color:var(--amber)}
+.hero h1{font-size:clamp(2.6rem,5vw,4.25rem);letter-spacing:-.02em;max-width:560px}
+.hero p.sub{font-size:1.2rem;color:var(--muted);max-width:520px;margin-bottom:36px}
+.cta{display:flex;gap:16px;flex-wrap:wrap}
+.hero-img{min-height:340px}
+/* services */
+.services{background:var(--oat);padding:80px 0}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:36px;margin-top:40px}
+.card{background:var(--cream);border-radius:20px;padding:32px}
+.card h3{font-size:1.6rem;margin-bottom:12px}
+.card p{color:var(--muted)}
+.badge{display:block;background:var(--coral);color:#fff;font-weight:700;font-size:.95rem;border-radius:14px;padding:14px 18px;margin-top:22px}
+/* menu */
+.menu{padding:80px 0}
+.menu-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
+.menu-head p{max-width:380px;color:var(--muted);text-align:right}
+.items{display:grid;grid-template-columns:repeat(3,1fr);gap:34px 36px;margin-top:40px}
+.item{background:#fff;border-radius:16px;overflow:hidden}
+.item .ph{height:210px}
+.item div.t{padding:20px 24px 24px}
+.item h3{font-size:1.5rem}.item p{font-size:.92rem;color:var(--muted)}
+/* quote */
+.quote{background:var(--oat);padding:80px 0}
+.qgrid{display:grid;grid-template-columns:1fr 1.5fr;gap:80px;align-items:start}
+.qgrid .intro p{color:var(--muted);font-size:1.1rem}
+.qgrid .where{margin-top:36px;font-weight:500}
+form{background:var(--cream);border-radius:24px;padding:36px;display:grid;grid-template-columns:1fr 1fr;gap:22px 24px}
+.full{grid-column:1/-1}
+label,legend{display:block;font-size:.85rem;font-weight:700;margin-bottom:8px}
+input,textarea{width:100%;font:1rem 'DM Sans',sans-serif;color:var(--esp);background:#fff;border:1.5px solid transparent;border-radius:10px;padding:15px 16px}
+input:focus,textarea:focus{outline:none;border-color:var(--amber)}
+textarea{min-height:130px;resize:vertical}
+fieldset{border:0}
+.chips{display:flex;gap:12px;flex-wrap:wrap}
+.chips input{position:absolute;opacity:0;width:0}
+.chips label{margin:0;padding:12px 20px;border-radius:999px;background:#fff;font-weight:500;font-size:.95rem;cursor:pointer;border:1.5px solid transparent}
+.chips input:checked+label{background:var(--coral);color:#fff;font-weight:700}
+.chips input:focus-visible+label{border-color:var(--amber)}
+form .btn{width:100%;font-size:1.1rem;padding:19px}
+/* footer */
+footer{background:var(--esp);color:var(--cream);padding:72px 0 32px}
+.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:48px}
+footer .logo{font-size:1.75rem;margin-bottom:12px}
+footer p,footer li{color:#D9CDBF;list-style:none}
+footer h4{font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:#E0A25F;margin-bottom:12px}
+footer li{margin-bottom:6px}
+.fbot{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;border-top:1px solid #5A4A3E;margin-top:48px;padding-top:24px;font-size:.88rem;color:#B9AA9A}
+.social{display:flex;gap:10px}
+.social a{width:40px;height:40px;border-radius:50%;background:var(--coral);display:grid;place-items:center}
+.social svg{width:19px;height:19px;fill:#fff}
+@media(max-width:900px){
+.hero{grid-template-columns:1fr}.hero-text{padding:32px 24px 56px}nav{margin-bottom:48px}.hero-img{order:-1;min-height:260px}
+.grid3,.items{grid-template-columns:1fr 1fr}.qgrid{grid-template-columns:1fr;gap:40px}.fgrid{grid-template-columns:1fr}.menu-head p{text-align:left}}
+@media(max-width:600px){.grid3,.items,form{grid-template-columns:1fr}form{padding:24px}.btn{width:100%;text-align:center}nav .links{gap:16px}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-text">
+    <nav>
+      <a class="logo" href="#top">Baked Goods by Cheryl Brown</a>
+      <div class="links"><a href="#services">Services</a><a href="#menu">Menu</a><a href="#quote">Quote</a></div>
+    </nav>
+    <div class="eyebrow">Houston, TX &nbsp;|&nbsp; Catering &nbsp;|&nbsp; Meal Prep &nbsp;|&nbsp; Bakery</div>
+    <h1>Comfort Food, Crafted Fresh in Houston.</h1>
+    <hr class="rule">
+    <p class="sub">Made-from-scratch catering, weekly meal prep, and classic homemade desserts, cooked with the kind of care you taste at the first bite.</p>
+    <div class="cta">
+      <a class="btn btn-coral" href="#quote">Order / Request a Quote</a>
+      <a class="btn btn-out" href="#menu">Explore the Menu</a>
+    </div>
+  </div>
+  <div class="hero-img"><img src="https://images.pexels.com/photos/7103710/pexels-photo-7103710.jpeg" alt="A delicious indoor buffet with assorted dishes on a wooden table."></div>
+</header>
+
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="eyebrow">Our Services</div>
+    <h2>Good food for every table</h2>
+    <div class="grid3">
+      <article class="card"><hr class="rule" style="margin-top:0"><h3>Event Catering</h3><p>Custom spreads for birthdays, corporate lunches, holidays, and family gatherings.</p></article>
+      <article class="card"><hr class="rule" style="margin-top:0"><h3>Weekly Meal Prep</h3><p>Balanced meals with 1 protein + 2 sides (like mac &amp; cheese and a green veggie), delivered across Houston.</p><span class="badge">Starting around $21–$25 per meal, based on weekly volume</span></article>
+      <article class="card"><hr class="rule" style="margin-top:0"><h3>Homemade Baked Goods</h3><p>Scratch-baked cakes, cookies, pies, and classic Southern treats made to order.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="menu" id="menu">
+  <div class="wrap">
+    <div class="menu-head">
+      <div><div class="eyebrow">Baked Goods Menu</div><h2>Baked from scratch, made to order</h2></div>
+      <p>Ask for any of these in a custom quantity for gifts, parties, and holidays.</p>
+    </div>
+    <div class="items">
+      <article class="item"><div class="ph"><img src="https://images.pexels.com/photos/27850030/pexels-photo-27850030.jpeg" alt="Homemade chocolate brownie topped with pecans"></div><div class="t"><h3>Brownies</h3><p>With pecans &amp; without pecans</p></div></article>
+      <article class="item"><div class="ph"><img src="https://images.pexels.com/photos/8794213/pexels-photo-8794213.jpeg" alt="Almond and peanut brittle pieces"></div><div class="t"><h3>Peanut Brittle</h3><p>Crunchy, buttery, made in small batches</p></div></article>
+      <article class="item"><div class="ph"><img src="https://images.pexels.com/photos/40499978/pexels-photo-40499978.jpeg" alt="Decorative cookies and cupcakes on a tray"></div><div class="t"><h3>Tea Cakes</h3><p>Soft, old-fashioned Southern classic</p></div></article>
+      <article class="item"><div class="ph"><img src="https://images.pexels.com/photos/8081573/pexels-photo-8081573.jpeg" alt="Chocolate chip cookies stacked on a white plate"></div><div class="t"><h3>Chocolate Chip Cookies</h3><p>Golden edges, gooey centers</p></div></article>
+      <article class="item"><div class="ph"><img src="https://images.pexels.com/photos/10688029/pexels-photo-10688029.jpeg" alt="Oatmeal raisin cookies stacked on a wooden board"></div><div class="t"><h3>Oatmeal Raisin Cookies</h3><p>Chewy, spiced, and loaded</p></div></article>
+      <article class="item"><div class="ph"><img src="https://images.pexels.com/photos/13554342/pexels-photo-13554342.jpeg" alt="Banana pudding parfaits with wafer biscuits"></div><div class="t"><h3>Banana Pudding</h3><p>Layers of custard, wafers, and banana</p></div></article>
+      <article class="item"><div class="ph"><img src="https://images.pexels.com/photos/36590626/pexels-photo-36590626.jpeg" alt="Slicing a homemade pound cake"></div><div class="t"><h3>Pound Cake</h3><p>Buttery, dense, and golden</p></div></article>
+      <article class="item"><div class="ph"><img src="https://images.pexels.com/photos/5856633/pexels-photo-5856633.jpeg" alt="Chocolate cake slice with pecans"></div><div class="t"><h3>German Chocolate Cake</h3><p>Rich cake, coconut-pecan frosting</p></div></article>
+      <article class="item"><div class="ph"><img src="https://images.pexels.com/photos/5491339/pexels-photo-5491339.jpeg" alt="Sliced homemade pie"></div><div class="t"><h3>Sweet Potato Pie</h3><p>Silky, spiced, and holiday-ready</p></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="quote" id="quote">
+  <div class="wrap qgrid">
+    <div class="intro">
+      <div class="eyebrow">Request a Quote</div>
+      <h2>Let's plan something delicious.</h2>
+      <hr class="rule">
+      <p>Tell us about your event, your weekly meal prep needs, or the treats you're craving. We'll reply with a custom quote, usually within one business day.</p>
+      <p class="where">Houston, TX<br>Catering, meal prep &amp; bakery</p>
+    </div>
+    <form action="https://formsubmit.co/orders@homemadegood.com" method="POST">
+      <input type="hidden" name="_subject" value="New quote request from HomeMadeGood.com">
+      <input type="hidden" name="_template" value="table">
+      <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+      <div><label for="name">Name</label><input id="name" name="Name" required placeholder="Your full name" autocomplete="name"></div>
+      <div><label for="email">Email</label><input id="email" name="email" type="email" required placeholder="you@email.com" autocomplete="email"></div>
+      <div><label for="phone">Phone</label><input id="phone" name="Phone" type="tel" placeholder="(713) 555-0123" autocomplete="tel"></div>
+      <div><label for="date">Event Date</label><input id="date" name="Event Date" type="date"></div>
+      <fieldset class="full"><legend>Service Type</legend>
+        <div class="chips">
+          <input type="radio" name="Service Type" id="s1" value="Catering" checked><label for="s1">Catering</label>
+          <input type="radio" name="Service Type" id="s2" value="Baked Goods"><label for="s2">Baked Goods</label>
+          <input type="radio" name="Service Type" id="s3" value="Weekly Meal Prep"><label for="s3">Weekly Meal Prep</label>
+        </div>
+      </fieldset>
+      <div class="full"><label for="qty">Guest Count or Quantity</label><input id="qty" name="Guest Count or Quantity" placeholder="e.g. 40 guests, or 2 dozen cookies"></div>
+      <div class="full"><label for="notes">Menu Items / Notes</label><textarea id="notes" name="Menu Items / Notes" placeholder="Tell us what you'd like: dishes, flavors, dietary needs, delivery details…"></textarea></div>
+      <button class="btn btn-coral full" type="submit">Request My Quote</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div><div class="logo">Baked Goods by Cheryl Brown</div><p>Comfort food, crafted fresh. Catering, weekly meal prep, and homemade baked goods for Houston.</p></div>
+      <div><h4>Service Area</h4><ul><li>Houston, TX and surrounding areas</li><li>HomeMadeGood.com</li></ul></div>
+      <div><h4>Contact</h4><ul><li>hello@HomeMadeGood.com</li><li>(713) 555-0123</li></ul></div>
+    </div>
+    <div class="fbot">
+      <span>© 2026 Baked Goods by Cheryl Brown. Made with love in Houston.</span>
+      <div class="social">
+        <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10Zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4ZM17.3 5.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4ZM7.5 2h9A5.5 5.5 0 0 1 22 7.5v9a5.5 5.5 0 0 1-5.5 5.5h-9A5.5 5.5 0 0 1 2 16.5v-9A5.5 5.5 0 0 1 7.5 2Zm0 1.8A3.7 3.7 0 0 0 3.8 7.5v9a3.7 3.7 0 0 0 3.7 3.7h9a3.7 3.7 0 0 0 3.7-3.7v-9a3.7 3.7 0 0 0-3.7-3.7Z"/></svg></a>
+        <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M13.5 22v-8.5H16l.5-3.3h-3V8.1c0-1 .4-1.7 1.8-1.7h1.4V3.5c-.3 0-1.2-.2-2.2-.2-2.3 0-3.8 1.4-3.8 3.9v2.3H8v3.3h2.5V22Z"/></svg></a>
+        <a href="#" aria-label="TikTok"><svg viewBox="0 0 24 24"><path d="M16.6 2h-3.1v13.2a2.8 2.8 0 1 1-2-2.7V9.3a6 6 0 1 0 5.1 5.9V8.6a7.5 7.5 0 0 0 4.4 1.4V6.9A4.4 4.4 0 0 1 16.6 2Z"/></svg></a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
